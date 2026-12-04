@@ -9,7 +9,7 @@ I am a final year Computer Science student currently exploring my career possibi
 
 - 🔭 **Current Focus:** Final Year Computer Science project, which is an online child data analytics platform embedding Machine learning as well as an LLM integration.
 - 🌱 **Learning & Exploration:** What concepts, frameworks, or languages are you currently diving into?
-- ⚡ **Core Interests:** What domains excite you most? (e.g., Data Science, Embedded Systems, Mobile Apps, Cybersecurity, Cloud Infrastructure)
+- ⚡ **Core Interests:** Project Management, Cloud Infrastructure, AI/ML
 
 ---
 
